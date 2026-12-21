@@ -1,4 +1,3 @@
-<!-- markdownlint-disable MD029 -->
 # Stock Indicators for Python: QuickStart Guide
 
 A beginner's guide to setting up and using the [Stock Indicators for Python](https://python.stockindicators.dev) library for financial market analysis.
@@ -63,7 +62,7 @@ dotnet --version   # Should be ≥ 6.0
    pip install stock-indicators
    ```
 
-   > I'm using `v1.3.1`, the latest version.  You should see it installed in `.venv/Lib/site-packages`.
+   > I'm using `v1.3.5`, the latest version.  You should see it installed in `.venv/Lib/site-packages`.
 
    ```bash
    # verify the install
@@ -72,11 +71,12 @@ dotnet --version   # Should be ≥ 6.0
 
    ```console
    ...
-   clr-loader==0.2.7
-   pycparser==2.22
-   pythonnet==3.0.5
-   stock-indicators==1.3.1
-   typing_extensions==4.12.2
+   cffi==2.1.1
+   clr-loader==0.3.1
+   pycparser==3.12
+   pythonnet==3.2.1
+   stock-indicators==1.3.5
+   typing_extensions==4.16.0
    ...
    ```
 
@@ -84,9 +84,9 @@ dotnet --version   # Should be ≥ 6.0
 
 It's time to start writing some code.
 
-5. To start, **add a [`quotes.csv`](quotes.csv) file** containing historical financial market prices in OHLCV format.  Use the one I put in this repo.  You can worry about all the available [stock quote sources](https://github.com/facioquo/stock-indicators-dotnet/discussions/579) later.
+1. To start, **add a [`quotes.csv`](quotes.csv) file** containing historical financial market prices in OHLCV format.  Use the one I put in this repo.  You can worry about all the available [stock quote sources](https://github.com/facioquo/stock-indicators-dotnet/discussions/579) later.
 
-6. **Create a [`main.py`](main.py) file and import the utilities we'll be using at the top of it.**
+2. **Create a [`main.py`](main.py) file and import the utilities we'll be using at the top of it.**
 
    ```python
    import csv
@@ -95,7 +95,7 @@ It's time to start writing some code.
    from stock_indicators import indicators, Quote
    ```
 
-7. **Import the data** from [the CSV file](quotes.csv) and convert it into an iterable list of the `Quote` class.
+3. **Import the data** from [the CSV file](quotes.csv) and convert it into an iterable list of the `Quote` class.
 
    ```python
    # Get price history data from CSV file
@@ -120,14 +120,14 @@ It's time to start writing some code.
 
    > These `quotes` can now be used by the `stock-indicators` library.  For a quickstart that uses **pandas.DataFrame**, see our online _ReplIt_ code example for the [Williams Fractal indicator](https://replit.com/@daveskender/Stock-Indicators-for-Python-Williams-Fractal).
 
-8. **Calculate [an indicator](https://python.stockindicators.dev/indicators/)** from the `quotes`
+4. **Calculate [an indicator](https://python.stockindicators.dev/indicators/)** from the `quotes`
 
    ```python
    # Calculate 5-period Simple Moving Average
    results = indicators.get_sma(quotes, 5)
    ```
 
-9. **Configure `results`** for console output
+5. **Configure `results`** for console output
 
    ```python
    # Show the results
@@ -139,7 +139,7 @@ It's time to start writing some code.
 
 ## Run the code
 
-10. Click the _**Run Python File in Terminal**_ (&#9658;) play button in the top-right side of the VS Code editor to run the code, or execute from the commandline in your bash terminal.  The SMA indicator output will print to the console.
+1. Click the _**Run Python File in Terminal**_ (&#9658;) play button in the top-right side of the VS Code editor to run the code, or execute from the commandline in your bash terminal.  The SMA indicator output will print to the console.
 
     ```bash
     # from CLI (optional)

@@ -10,6 +10,12 @@
 
   "pylint.importStrategy": "fromEnvironment",        // default: "useBundled"
 
+  "[markdown]": {
+    "editor.defaultFormatter": "DavidAnson.vscode-markdownlint",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.markdownlint": "explicit"
+    }
+  },
   "[python]": {
     "editor.defaultFormatter": "ms-python.black-formatter" // default: null
   }
