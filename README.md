@@ -63,7 +63,7 @@ dotnet --version   # Should be ≥ 6.0
    pip install stock-indicators
    ```
 
-   > I'm using `v1.3.1`, the latest version.  You should see it installed in `.venv/Lib/site-packages`.
+   > I'm using `v1.3.5`, the latest version.  You should see it installed in `.venv/Lib/site-packages`.
 
    ```bash
    # verify the install
@@ -72,11 +72,12 @@ dotnet --version   # Should be ≥ 6.0
 
    ```console
    ...
-   clr-loader==0.2.7
-   pycparser==2.22
-   pythonnet==3.0.5
-   stock-indicators==1.3.1
-   typing_extensions==4.12.2
+   cffi==2.1.1
+   clr-loader==0.3.1
+   pycparser==3.12
+   pythonnet==3.2.1
+   stock-indicators==1.3.5
+   typing_extensions==4.16.0
    ...
    ```
 

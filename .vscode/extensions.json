@@ -1,5 +1,6 @@
 {
     "recommendations": [
+        "DavidAnson.vscode-markdownlint",
         "donjayamanne.python-extension-pack",
         "ms-dotnettools.vscode-dotnet-runtime",
         "ms-python.black-formatter",
